@@ -1,0 +1,100 @@
+/* =====================================================
+   PATIE – Paw Print Preloader
+   ===================================================== */
+
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.5s ease 0.15s;
+}
+
+.preloader--hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.preloader--done {
+  display: none;
+}
+
+.preloader__frames {
+  position: relative;
+  width: 160px;
+  height: 160px;
+}
+
+.preloader__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  animation: frameOn 1.4s linear infinite;
+}
+
+.preloader__frame {
+  color: #6839cc;
+}
+
+@keyframes frameOn {
+  0% {
+    opacity: 1;
+  }
+  7.14% {
+    opacity: 1;
+  }
+  7.15% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.preloader__frame:nth-child(1) {
+  animation-delay: 0s;
+}
+.preloader__frame:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.preloader__frame:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.preloader__frame:nth-child(4) {
+  animation-delay: 0.3s;
+}
+.preloader__frame:nth-child(5) {
+  animation-delay: 0.4s;
+}
+.preloader__frame:nth-child(6) {
+  animation-delay: 0.5s;
+}
+.preloader__frame:nth-child(7) {
+  animation-delay: 0.6s;
+}
+.preloader__frame:nth-child(8) {
+  animation-delay: 0.7s;
+}
+.preloader__frame:nth-child(9) {
+  animation-delay: 0.8s;
+}
+.preloader__frame:nth-child(10) {
+  animation-delay: 0.9s;
+}
+.preloader__frame:nth-child(11) {
+  animation-delay: 1s;
+}
+.preloader__frame:nth-child(12) {
+  animation-delay: 1.1s;
+}
+.preloader__frame:nth-child(13) {
+  animation-delay: 1.2s;
+}
+.preloader__frame:nth-child(14) {
+  animation-delay: 1.3s;
+}
